@@ -1,153 +1,79 @@
-# 🔐 PasswordVault
+<div align="center">
 
-Um gerenciador de senhas seguro, leve e offline desenvolvido em **C++** utilizando **Qt 6**.
+<pre style="font-family: monospace; background: transparent; border: none; padding: 0; margin: 0; white-space: pre-wrap;">
+===================================================================
+                       PASSWORD VAULT
+  Gerenciador de senhas seguro, leve e offline em C++ / Qt 6
+===================================================================
+</pre>
 
-O PasswordVault foi criado com foco em privacidade e simplicidade, permitindo armazenar credenciais de forma criptografada sem depender de serviços em nuvem.
+[![C++](https://img.shields.io/badge/C++-17/20-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)](https://isocpp.org/)
+[![Qt 6](https://img.shields.io/badge/Qt-6.x-41CD52?style=flat-square&logo=qt&logoColor=white)](https://www.qt.io/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](https://opensource.org/licenses/MIT)
 
----
+</div>
 
-## ✨ Funcionalidades
+<div align="left">
+<pre style="font-family: monospace; background: transparent; border: none; padding: 0; margin: 0; white-space: pre-wrap;">
+<b>SOBRE O PROJETO</b>
 
-- 🔒 Armazenamento seguro de senhas
-- 🔑 Criptografia dos dados
-- 👤 Cadastro de múltiplas credenciais
-- 🔍 Pesquisa rápida
-- 📋 Copiar usuário e senha para a área de transferência
-- 🖥️ Interface com Qt
-- 💾 Funcionamento totalmente offline
-- 🚀 Execução portátil através de pendrive (Linux)
+O <b>PasswordVault</b> é um gerenciador de credenciais desenvolvido com foco em total privacidade, portabilidade e baixa pegada de memória. Ele armazena seus dados de forma criptografada localmente, sem dependência de nuvem ou serviços terceiros. Ideal para execução direta via pendrive em sistemas Linux.
 
----
 
-## 🛠️ Tecnologias
+<b>[01] FUNCIONALIDADES</b>
 
-- C++
-- Qt 6
-- CMake
-- JSON
-- Linux
+[x] Armazenamento seguro e local de credenciais
+[x] Criptografia de dados de ponta a ponta
+[x] Cadastro, edição e busca rápida de contas
+[x] Copia rápida (usuário/senha) para a área de transferência
+[x] Interface gráfica nativa e fluida com Qt 6
+[x] Funcionamento 100% offline (Zero telemetria/nuvem)
+[x] Execução portátil através de pendrive/mídia removível
 
----
 
-## 📂 Estrutura do projeto
+<b>[02] TECNOLOGIAS</b>
 
-```text
+- <b>Linguagem:</b> C++ (C++17 / C++20)
+- <b>Framework GUI:</b> Qt 6
+- <b>Build System:</b> CMake
+- <b>Persistência:</b> JSON Criptografado
+- <b>Ambiente Alvo:</b> Linux (Ubuntu / Mint / Arch / Debian)
+
+
+<b>[03] ESTRUTURA DO PROJETO</b>
+
 PasswordVault/
-├── src/
-├── include/
-├── resources/
-├── build/
-├── CMakeLists.txt
-└── README.md
-```
+├── src/            --> Implementação dos módulos e UI
+├── include/        --> Headers (.h / .hpp)
+├── resources/      --> Ícones, temas e assets
+├── build/          --> Diretório de compilação
+├── CMakeLists.txt  --> Configuração de build do CMake
+└── README.md       --> Documentação
+</pre>
 
 ---
 
-## 🚀 Compilação
+## 🛠️ Compilação e Instalação
 
-### Dependências
-
-Ubuntu / Linux Mint
+### 1. Instalar Dependências (Ubuntu / Linux Mint)
 
 ```bash
 sudo apt update
+sudo apt install -y build-essential cmake qt6-base-dev qt6-tools-dev qt6-tools-dev-tools
 
-sudo apt install \
-    build-essential \
-    cmake \
-    qt6-base-dev \
-    qt6-tools-dev \
-    qt6-tools-dev-tools
-```
-
-### Clonar
-
-```bash
-git clone https://github.com/SEU-USUARIO/PasswordVault.git
-
+# Clonar repositório
+git clone https://github.com/marcosaraujodev083-tech/PasswordVault.git
 cd PasswordVault
-```
 
-### Compilar
-
-```bash
-mkdir build
-
-cd build
-
+# Criar build e compilar
+mkdir build && cd build
 cmake ..
-
 make -j$(nproc)
-```
 
-### Executar
-
-```bash
+# Executar
 ./PasswordVault
-```
 
----
 
-## 💾 Executando pelo pendrive
+Marcos Araújo
 
-O projeto foi desenvolvido para também funcionar diretamente de um dispositivo USB.
-
-Após copiar o executável para um pendrive Linux (EXT4), basta executar:
-
-```bash
-./PasswordVault
-```
-
-É possível configurar a abertura automática ao conectar o pendrive utilizando um serviço do `systemd` ou monitoramento via `udev`.
-
----
-
-## 🔐 Segurança
-
-- Os dados permanecem apenas no dispositivo local.
-- Nenhuma informação é enviada para servidores.
-- Funcionamento 100% offline.
-- Controle total do usuário sobre os arquivos.
-
----
-
-## 📌 Roadmap
-
-- [x] Cadastro de senhas
-- [x] Edição de registros
-- [x] Exclusão de registros
-- [x] Persistência em JSON
-- [x] Pesquisa
-- [ ] Criptografia AES-256
-- [ ] Geração automática de senhas
-- [ ] Categorias
-- [ ] Backup criptografado
-- [ ] Autenticação por chave USB
-- [ ] Bloqueio automático por inatividade
-- [ ] Suporte para Windows
-- [ ] Exportação/Importação
-
----
-
-## 🤝 Contribuições
-
-Contribuições são bem-vindas.
-
-Caso encontre algum problema, abra uma **Issue** ou envie um **Pull Request**.
-
----
-
-## 📄 Licença
-
-Este projeto está licenciado sob a licença MIT.
-
----
-
-## 👨‍💻 Autor
-
-**Marcos Araújo**
-
-Desenvolvedor de Software
-
-GitHub:
-https://github.com/marcosaraujodev083-tech
+Engenheiro de Software
