@@ -1,10 +1,10 @@
-<div align="center">
+<div></div>
 
 <pre style="font-family: monospace; background: transparent; border: none; padding: 0; margin: 0; white-space: pre-wrap;">
-===================================================================
+
                        PASSWORD VAULT
   Gerenciador de senhas seguro, leve e offline em C++ / Qt 6
-===================================================================
+
 </pre>
 
 [![C++](https://img.shields.io/badge/C++-17/20-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)](https://isocpp.org/)
@@ -53,7 +53,7 @@ PasswordVault/
 
 ---
 
-## 🛠️ Compilação e Instalação
+## Compilação e Instalação
 
 ### 1. Instalar Dependências (Ubuntu / Linux Mint)
 
